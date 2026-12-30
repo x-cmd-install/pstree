@@ -1,3 +1,67 @@
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: pstree
+  binname: pstree
+  visiblename: pstree
+  version: "2.39"
+  origversion: null
+  status: outdated
+- repo: nix_stable_24_05
+  srcname: pstree
+  visiblename: pstree
+  version: "2.39"
+  origversion: null
+  status: outdated
+  summary: Show the set of running processes as a tree
+  maintainers:
+    - c0bw3b@gmail.com
+  licenses:
+    - GPL-2.0
+- repo: nix_stable_24_11
+  srcname: pstree
+  visiblename: pstree
+  version: "2.39"
+  origversion: null
+  status: outdated
+  summary: Show the set of running processes as a tree
+  maintainers:
+    - c0bw3b@gmail.com
+  licenses:
+    - GPL-2.0
+- repo: nix_stable_25_05
+  srcname: pstree
+  visiblename: pstree
+  version: "2.39"
+  origversion: null
+  status: outdated
+  summary: Show the set of running processes as a tree
+  maintainers:
+    - c0bw3b@gmail.com
+  licenses:
+    - GPL-2.0
+- repo: nix_stable_25_11
+  srcname: pstree
+  visiblename: pstree
+  version: "2.39"
+  origversion: null
+  status: outdated
+  summary: Show the set of running processes as a tree
+  maintainers:
+    - c0bw3b@gmail.com
+  licenses:
+    - GPL-2.0
+- repo: aix_osp
+  srcname: pstree
+  visiblename: pstree
+  version: "2.38"
+  origversion: 2.38-1
+  status: legacy
+- repo: aix_osp
+  srcname: pstree
+  visiblename: pstree
+  version: "2.39"
+  origversion: 2.39-1
+  status: outdated
 - repo: aix_osp
   srcname: pstree
   visiblename: pstree
@@ -22,18 +86,6 @@
   version: "2.36"
   origversion: 2.36-1
   status: legacy
-- repo: aix_osp
-  srcname: pstree
-  visiblename: pstree
-  version: "2.38"
-  origversion: 2.38-1
-  status: legacy
-- repo: aix_osp
-  srcname: pstree
-  visiblename: pstree
-  version: "2.39"
-  origversion: 2.39-1
-  status: outdated
 - repo: alpine_3_18
   subrepo: main
   srcname: pstree
@@ -311,14 +363,6 @@
   version: "2.39"
   origversion: null
   status: outdated
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: pstree
-  binname: pstree
-  visiblename: pstree
-  version: "2.39"
-  origversion: null
-  status: outdated
 - repo: macports
   srcname: sysutils/pstree
   binname: pstree
@@ -333,50 +377,6 @@
     - GPL-2
   categories:
     - sysutils
-- repo: nix_stable_24_05
-  srcname: pstree
-  visiblename: pstree
-  version: "2.39"
-  origversion: null
-  status: outdated
-  summary: Show the set of running processes as a tree
-  maintainers:
-    - c0bw3b@gmail.com
-  licenses:
-    - GPL-2.0
-- repo: nix_stable_24_11
-  srcname: pstree
-  visiblename: pstree
-  version: "2.39"
-  origversion: null
-  status: outdated
-  summary: Show the set of running processes as a tree
-  maintainers:
-    - c0bw3b@gmail.com
-  licenses:
-    - GPL-2.0
-- repo: nix_stable_25_05
-  srcname: pstree
-  visiblename: pstree
-  version: "2.39"
-  origversion: null
-  status: outdated
-  summary: Show the set of running processes as a tree
-  maintainers:
-    - c0bw3b@gmail.com
-  licenses:
-    - GPL-2.0
-- repo: nix_stable_25_11
-  srcname: pstree
-  visiblename: pstree
-  version: "2.39"
-  origversion: null
-  status: outdated
-  summary: Show the set of running processes as a tree
-  maintainers:
-    - c0bw3b@gmail.com
-  licenses:
-    - GPL-2.0
 - repo: nix_stable_26_05
   srcname: pstree
   visiblename: pstree
@@ -391,25 +391,25 @@
 - repo: nix_stable_26_11
   srcname: pstree
   visiblename: pstree
-  version: "2.39"
+  version: "2.40"
   origversion: null
-  status: outdated
+  status: newest
   summary: Show the set of running processes as a tree
   maintainers:
     - ihar.hrachyshka@gmail.com
   licenses:
-    - GPL-2.0
+    - GPL-3.0-only
 - repo: nix_unstable
   srcname: pstree
   visiblename: pstree
-  version: "2.39"
+  version: "2.40"
   origversion: null
-  status: outdated
+  status: newest
   summary: Show the set of running processes as a tree
   maintainers:
     - ihar.hrachyshka@gmail.com
   licenses:
-    - GPL-2.0
+    - GPL-3.0-only
 - repo: openbsd
   srcname: sysutils/pstree
   binname: pstree
